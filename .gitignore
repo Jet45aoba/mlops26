@@ -1,0 +1,39 @@
+
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Файлы с секретами и ключами
+secrets.py
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# Папка с данными
+data/
+
+# Системные файлы Mac
+.DS_Store
+
+# ML-артефакты
+model.pkl
+*.pkl
+
+# IDE
+.idea/
+.vscode/
+
+
