@@ -14,6 +14,7 @@ __pycache__/
 .virtual_documents/
 
 # Файлы с секретами и ключами
+secretkeys.py
 secrets.py
 .env
 .env.*
@@ -35,5 +36,3 @@ model.pkl
 # IDE
 .idea/
 .vscode/
-
-
