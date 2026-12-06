@@ -1,3 +1,4 @@
+
 services:
   train:
     build:
@@ -8,6 +9,18 @@ services:
       ACCESS_KEY: ${ACCESS_KEY}
     volumes:
       - model_data:/app/models
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    volumes:
+      - model_data:/app/models:ro
+    depends_on:
+      train:
+        condition: service_completed_successfully
 
 volumes:
   model_data:

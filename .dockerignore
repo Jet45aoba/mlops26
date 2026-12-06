@@ -1,0 +1,10 @@
+secretkeys.py
+secrets.py
+.env
+.git
+.venv
+__pycache__
+*.pyc
+*.pkl
+models/
+notebooks/
