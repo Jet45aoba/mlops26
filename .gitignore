@@ -36,3 +36,7 @@ model.pkl
 # IDE
 .idea/
 .vscode/
+
+# Ёксперименты и артефакты MLflow
+mlruns/
+**/mlruns/
