@@ -4,3 +4,5 @@ scikit-learn
 boto3
 fastapi
 uvicorn
+pytest
+httpx
